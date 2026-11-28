@@ -1,21 +1,21 @@
 class Anycloud < Formula
   desc "Run AI workloads on any cloud account to find the cheapest GPU"
   homepage "https://anycloud.sh"
-  version "0.1.84"
+  version "0.1.85"
   license "Apache-2.0"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.84/anycloud-darwin-arm64.tar.gz"
-    sha256 "8afbfc904b13f92ec47c40558060eef63c03569223652f55a00ac1c2ed1df8e0"
+    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.85/anycloud-darwin-arm64.tar.gz"
+    sha256 "a646278c8407082838bd9e6ef801f0e0ecb8053fb66b2bc8ae6d7dd2d13fd57f"
   elsif OS.mac?
-    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.84/anycloud-darwin-x64.tar.gz"
-    sha256 "3b80540237053fa0a446ae483970b9c8d46989f1ab476d7689fbfc8d1228fe33"
+    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.85/anycloud-darwin-x64.tar.gz"
+    sha256 "34f0465d569c762302894d86cae8de08a42b6ecc21c26326d7aea81d17279798"
   elsif Hardware::CPU.arm?
-    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.84/anycloud-linux-arm64.tar.gz"
-    sha256 "a8d4f76233fe116a61a0b9bc19c09d6e44694d74c9e12add80b7156aee489acf"
+    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.85/anycloud-linux-arm64.tar.gz"
+    sha256 "47cc42d3629949f71e7cf935fd7752900f065af5a2e41ecb32e64dc76489379a"
   else
-    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.84/anycloud-linux-x64.tar.gz"
-    sha256 "670c6f4c5e6b7706f7dd9661b5f77b85ca5657fd720d9c4d065fb7ecb6c231db"
+    url "https://github.com/anycloud-sh/releases/releases/download/v0.1.85/anycloud-linux-x64.tar.gz"
+    sha256 "988a2e882daa12c65d6f9013fce9d499d6da590a5b1f788ad873c44124f9d08b"
   end
 
   def install
